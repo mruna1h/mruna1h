@@ -49,18 +49,6 @@
   <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="44" height="44" />
 </p>
 
-## 📊 GitHub Activity
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=mruna1h&theme=github-dark&mode=dark" alt="mruna1h's GitHub Stats" width="49%" />
-  <img src="https://streak-stats.demolab.com/?user=mruna1h&theme=dark&hide_border=true&cache_seconds=86400" alt="mruna1h's GitHub Streak" width="49%" />
-</p>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=mruna1h&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=mruna1h&theme=github-dark&mode=dark" alt="mruna1h's Contribution Activity" width="100%" />
-</p>
-
 ## 🔗 Connect & Competitive Programming
 <p align="center">
   <a href="https://www.linkedin.com/in/mrunalhatekar/" target="_blank">
