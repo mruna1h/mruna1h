@@ -20,7 +20,6 @@
 | **[GestureGroove](https://github.com/mruna1h/GestureGroove)** | Python, MediaPipe, scikit-learn, FastAPI | Real-time hand gesture-controlled Spotify player powered by MediaPipe landmarks and a custom ML classifier |
 | **[Maze_Runner](https://github.com/mruna1h/Maze_Runner)** | Python | Reinforcement learning agent trained to navigate mazes |
 | **[metadata_stripper](https://github.com/mruna1h/metadata_stripper)** | JavaScript, HTML5 Canvas | Zero-server web app to inspect hidden EXIF data (GPS, camera models, timestamps) and download scrubbed images |
-| **[pattern-ml-numpy](https://github.com/mruna1h/pattern-ml-numpy)** | Python, NumPy | From-scratch Logistic Regression and 2-layer neural network built without autograd frameworks |
 
 ## 🛠️ Languages & Tools
 
