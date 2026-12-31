@@ -7,10 +7,10 @@
 </p>
 
 ## 📌 About Me
-- 🎓 Computer Science & Engineering undergrad at **NIT Calicut**
-- ⚙️ Focused on systems programming, algorithms, and building ML/RL from first principles in **C/C++** and **Python**
-- 🧩 Competitive programmer on [Codeforces](https://codeforces.com/profile/mruna1) and [LeetCode](https://leetcode.com/u/Mruna1/)
-- 🧭 *Understanding one layer below the abstraction.*
+- Computer Science & Engineering undergrad at **NIT Calicut**
+- Focused on systems programming, algorithms, and building ML/RL from first principles in **C/C++** and **Python**
+- Competitive programmer on [Codeforces](https://codeforces.com/profile/mruna1) and [LeetCode](https://leetcode.com/u/Mruna1/)
+- *Understanding one layer below the abstraction.*
 
 ## 🚀 Featured Projects
 
